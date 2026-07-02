@@ -16,7 +16,7 @@ The bot detects your tier automatically — same code, richer output on PRO. Bat
 ## Quickstart (5 minutes)
 
 ```bash
-git clone https://github.com/LamboPoewert/rug-check-telegram-bot
+git clone https://github.com/madeonsol/rug-check-telegram-bot
 cd rug-check-telegram-bot
 
 # 1. Free API key (200 req/day, no payment): https://madeonsol.com/pricing
