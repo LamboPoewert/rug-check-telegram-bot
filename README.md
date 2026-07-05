@@ -4,6 +4,8 @@ Paste a token mint into Telegram → get a **scored rug-risk report** back in se
 
 Powered by the [MadeOnSol](https://madeonsol.com) token intelligence API.
 
+📖 **Full tutorial:** [Build a Solana rug-check Telegram bot in 10 minutes](https://madeonsol.com/blog/build-solana-rug-check-telegram-bot)
+
 | Your key | What you get per mint |
 |---|---|
 | **Free** | 0–100 **early-buyer quality** score — known dump-cluster wallets in the first buyers, bot domination, KOL/alpha-wallet presence |
